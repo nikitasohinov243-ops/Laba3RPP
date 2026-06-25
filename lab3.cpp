@@ -153,7 +153,7 @@ public:
     }
 };
 
-//Генерация случайных данных и тестирование
+//Генерация случайных данных
 vector<int> genRandomArray(int n) {
     vector<int> arr(n);
     for (int& x : arr) x = rand() % 100;
